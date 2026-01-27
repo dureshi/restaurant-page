@@ -1,0 +1,145 @@
+:root {
+    --background-color: rgb(242, 242, 242);
+    --container-height: calc(100vh - 94.5px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 600;
+    margin: 20px;
+}
+
+/*=======NAVIGATION=====*/
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-button {
+    color: black;
+    height: 40px;
+    width: 80px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border: none;
+    background-color: white;
+}
+
+.nav-button.active {
+    color: red;
+    border-bottom: 2px solid red;
+    font-weight: 600;
+}
+
+.nav-button:hover {
+    color: red;
+    font-weight: 600;
+}
+
+
+
+/*=======HOME=========*/
+
+.home-container {
+    background-color: var(--background-color);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    height: var(--container-height);
+}
+
+.home-container img {
+    width: 700px;
+    height: 500px;
+    border: 1px solid;
+    border-radius: 5em;
+}
+
+.text-area {
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    gap: 15px;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h3 {
+    color: red;
+}
+
+p {
+    font-size: 20px;
+}
+
+/*=======Menu==========*/
+
+.menu-container {
+    height: var(--container-height);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 30px;
+    margin: 20px;
+}
+
+.card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    height: 650px;
+    border-radius: 2em;
+    border: 2px solid;
+    align-items: center;
+    background-color: blanchedalmond;
+}
+
+h2 {
+    margin: 20px;
+}
+
+li {
+    font-size: 1em;
+    margin-top: 20px;
+}
+
+/*======Contact=======*/
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid;
+    border-radius: 1em;
+    height: 80px;
+    margin:10px;
+    background-color: blanchedalmond;
+    justify-content: center;
+}
+
+.contact-info p:first-child {
+    font-weight: 700;
+}
+
+.contact-info p{
+    margin-left: 30px;
+}
